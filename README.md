@@ -1,5 +1,5 @@
 # 💫 Hi 👋, I'm Jai Chadha
-**A passionate Full Stack Developer || Computer Science Engineer specializing in Internet Of Things & Intelligent Systems   || AIML,Cybersecurity,Operating System enthusiast**
+**A passionate Full Stack Developer || Computer Science Engineer with specialization in Internet Of Things & Intelligent Systems   || AIML,Cybersecurity,Operating System enthusiast**
 
 Email Me 👉 ✉️ **jaichadha04@gmail.com** For Collaboration/Project or any internship opportunity. 😊😊
 
